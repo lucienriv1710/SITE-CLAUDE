@@ -712,3 +712,38 @@ h1 em { color: inherit; font-style: normal; }
    .accompaniment-card ul { grid-column: 1; }
    .profile-cta { padding: 36px 22px; }
 }
+
+@media (min-width: 1440px) {
+  html { font-size: 150%; }
+
+  .container, .nav, .hero, .page-intro, .page-section, .footer { max-width: 1560px; }
+  .info-band-inner, .practice-grid, .accompaniment-process-inner { max-width: 1584px; }
+  .hero { min-height: 600px; }
+  .hero-text { padding: 54px 60px; }
+  .hero-photo { min-height: 600px; }
+  .hero-actions { gap: 36px; padding-top: 48px; }
+  .welcome { gap: 96px; padding-top: 84px; padding-bottom: 72px; }
+  .domains-head h2 { max-width: 840px; }
+  .hero-lead { max-width: 690px; }
+  .page-intro { padding: 60px 48px; }
+  .page-intro h1 { max-width: 1080px; }
+  .page-intro .lead { max-width: 840px; }
+  .page-section { padding: 0 48px 84px; }
+  .quote blockquote { max-width: 960px; }
+  .nav { min-height: 78px; padding: 12px 12px 12px 30px; }
+  .nav-links { gap: 27px; }
+  .nav-cta { padding: 13px 21px; }
+  .brand-mark { width: 54px; height: 54px; }
+  .brand-mark svg { width: 30px; height: 30px; }
+  .cards, .price-grid, .profile-domain-grid { gap: 30px; }
+  .card { min-height: 285px; padding: 36px; }
+  .price-card { padding: 42px; }
+  .accompaniment-card { padding: 36px; gap: 42px; }
+  .profile-photo { min-height: 630px; }
+  .profile-photo img { height: 630px; }
+  .therapy-photo { min-height: 570px; }
+  .therapy-photo img { min-height: 570px; }
+  .profile-cabinet { max-width: 1080px; }
+  .photo-pair-image { height: 390px; }
+  .map-frame { height: 540px; }
+}
